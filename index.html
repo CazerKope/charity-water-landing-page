@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Charity: Water | Make Clean Water Possible</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f7f9fb;
+        }
+
+        header {
+            background: #ffc907;
+            padding: 1rem 2rem;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                        url('https://images.unsplash.com/photo-1509099836639-18ba1795216d');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 6rem 2rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 2rem auto;
+            font-size: 1.2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #ffc907;
+            color: black;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #ffb700;
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 4rem 2rem;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .story {
+            text-align: center;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            text-align: center;
+            gap: 2rem;
+        }
+
+        .stat-box {
+            flex: 1 1 250px;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: 0.3s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-8px);
+        }
+
+        .stat-box h3 {
+            font-size: 2rem;
+            color: #ffc907;
+            margin-bottom: 0.5rem;
+        }
+
+        .final-cta {
+            background: #0a2540;
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .final-cta h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+            background: #eee;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .stats {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    charity: water — 100% of public donations fund clean water projects
+</header>
+
+<section class="hero">
+    <h1>Turn $40 Into Clean Water for Life</h1>
+    <p>
+        771 million people still live without access to clean drinking water.
+        Your donation funds sustainable water projects that transform entire communities.
+    </p>
+    <a href="https://www.charitywater.org/" class="cta-button" target="_blank">
+        Donate Now
+    </a>
+</section>
+
+<section>
+    <h2 class="section-title">Why Clean Water Changes Everything</h2>
+    <p class="story">
+        Access to clean water means children can attend school instead of walking miles each day.
+        It means women can build businesses. It means fewer waterborne diseases.
+        It means opportunity.
+        charity: water uses 100% of public donations to directly fund water projects,
+        proving that transparency and impact can coexist.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">The Global Water Crisis</h2>
+
+    <div class="stats">
+        <div class="stat-box">
+            <h3>771M</h3>
+            <p>People lack access to clean water</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>4 Hours</h3>
+            <p>Average time women spend collecting water daily</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>$40</h3>
+            <p>Can bring one person clean water for life</p>
+        </div>
+    </div>
+</section>
+
+<section class="final-cta">
+    <h2>You Can Be the Reason Someone Drinks Clean Water Today</h2>
+    <a href="https://www.charitywater.org/" class="cta-button" target="_blank">
+        Make an Impact
+    </a>
+</section>
+
+<footer>
+    Built as part of a digital marketing and web development project. 
+    Designed to inspire action and awareness.
+</footer>
+
+</body>
+</html>
